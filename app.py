@@ -7,7 +7,7 @@ import time
 from fpdf import FPDF
 
 st.set_page_config(page_title="Mülakat Ekranı", page_icon="📝", layout="wide")
-GOOGLE_API_KEY = "AIzaSyCkvAd7JsO1_JwWVnJ4qVpUTzW2SH1l7VQ"
+
 genai.configure(api_key=GOOGLE_API_KEY)
 model = genai.GenerativeModel('gemini-2.5-flash', generation_config={"response_mime_type": "application/json"})
 
